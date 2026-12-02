@@ -154,5 +154,5 @@ The analysis provides insights into customer segments, revenue contribution, pro
 
 The findings also support business recommendations around subscription growth, customer loyalty, discount optimization, product positioning, and targeted marketing.
 
-Author
-Shreeraam Sivaraman
+## Author
+## Shreeraam Sivaraman
